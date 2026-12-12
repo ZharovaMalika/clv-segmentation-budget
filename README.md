@@ -5,10 +5,9 @@ RFM + K-means segmentation, CLV prediction (BG/NBD + Gamma-Gamma and Random Fore
 and budget allocation scenarios.
 
 All code and results are in the folder [`clv_project_repo`](clv_project_repo):
-
-- `clv_project_repo/notebooks/research_data.ipynb`: the full notebook (Stages 1-5)
-- `clv_project_repo/outputs/figures/`: figures (PNG, 300 dpi)
-- `clv_project_repo/outputs/tables/`: tables (CSV)
-- `clv_project_repo/README.md`: details, how to run, assumptions and limitations
+- [Notebook (Stages 1-5)](clv_project_repo/notebooks/research_data.ipynb)
+- [Figures](clv_project_repo/outputs/figures)
+- [Tables](clv_project_repo/outputs/tables)
+- [Detailed README](clv_project_repo/README.md): how to run, assumptions and limitations
 
 Random seed: 42 in every stage.
