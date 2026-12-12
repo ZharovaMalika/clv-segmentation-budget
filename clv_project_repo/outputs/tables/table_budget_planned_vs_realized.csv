@@ -1,0 +1,7 @@
+source,strategy,planned,realized,realized / planned
+BG/NBD,Equal,15214.17,18145.85,1.19
+BG/NBD,Linear programming,25606.66,31089.09,1.21
+BG/NBD,Proportional to CLV,23978.25,29060.99,1.21
+ML,Equal,10019.92,18145.85,1.81
+ML,Linear programming,17274.23,31089.09,1.8
+ML,Proportional to CLV,16503.92,29714.69,1.8

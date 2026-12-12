@@ -1,0 +1,27 @@
+,Random Forest,XGBoost
+spend_180d,0.4911,0.2203
+total_spend,0.157,0.2169
+spend_90d,0.1205,0.1193
+purchase_days,0.0062,0.0921
+n_orders,0.0188,0.0763
+orders_90d,0.001,0.0279
+spend_per_day,0.0052,0.026
+aov_median,0.0123,0.0238
+aov_mean,0.0063,0.0169
+aov_max,0.0541,0.0154
+items_mean,0.0023,0.0153
+is_single_day,0.0,0.0135
+is_uk,0.0001,0.0131
+recency_over_gap,0.0011,0.0129
+gap_std,0.0065,0.0125
+spend_trend,0.0108,0.0113
+orders_180d,0.0004,0.011
+recency,0.0009,0.0101
+gap_median,0.0025,0.0101
+aov_std,0.0074,0.0093
+gap_mean,0.001,0.0088
+spend_30d,0.0537,0.0085
+n_products,0.0138,0.0082
+tenure,0.0014,0.0076
+lines_mean,0.0255,0.0073
+orders_30d,0.0001,0.0055

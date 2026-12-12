@@ -1,0 +1,3 @@
+Segment,Customers,Recency_median,Frequency_median,Monetary_median,Recency_mean,Frequency_mean,Monetary_mean,Calibration_revenue,Holdout_spend_mean,Holdout_spend_total,Holdout_active_rate,Share_customers_%,Share_cal_revenue_%,Share_holdout_revenue_%
+Champions,1746,30.0,8.0,2754.86,57.81,11.39,5947.93,10385085.42,2183.33,3812090.95,82.7,35.16,84.23,82.41
+Hibernating / lost,3220,217.0,2.0,414.54,232.55,1.97,603.75,1944078.44,252.68,813642.14,35.31,64.84,15.77,17.59

@@ -1,0 +1,7 @@
+source,strategy,spend,contacts,revenue,net_profit,ROI,revenue_uplift_%
+BG/NBD,Equal,496.6,496.6,18145.85,4947.16,9.96,0.0
+BG/NBD,Proportional to CLV,496.6,496.6,29060.99,8221.7,16.56,60.15
+BG/NBD,Linear programming,496.6,496.6,31089.09,8830.13,17.78,71.33
+ML,Equal,496.6,496.6,18145.85,4947.16,9.96,0.0
+ML,Proportional to CLV,496.6,496.6,29714.69,8417.81,16.95,63.75
+ML,Linear programming,496.6,496.6,31089.09,8830.13,17.78,71.33

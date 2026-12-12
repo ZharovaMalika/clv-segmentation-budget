@@ -1,0 +1,6 @@
+model,MAE,RMSE,R2,Spearman,Top-decile lift,Top-decile revenue share %,Total predicted / actual
+Random Forest (ML),716.32,4278.017,0.423,0.569,5.932,59.364,0.717
+XGBoost (ML),653.979,4378.832,0.396,0.603,6.036,60.407,0.55
+BG/NBD + Gamma-Gamma,615.928,3454.072,0.624,0.625,6.128,61.334,0.849
+Baseline: run-rate,636.295,3411.08,0.633,0.573,6.032,60.37,0.884
+Baseline: constant mean,1232.479,5632.603,0.0,,1.303,13.042,1.0

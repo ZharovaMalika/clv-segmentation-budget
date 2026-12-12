@@ -1,0 +1,3 @@
+model,MAE,RMSE,R2,Spearman,Top-decile lift,Top-decile revenue share %,Total predicted / actual
+Random Forest (ML),716.32,4278.017,0.423,0.569,5.932,59.364,0.717
+XGBoost (ML),653.979,4378.832,0.396,0.603,6.036,60.407,0.55

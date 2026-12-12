@@ -1,0 +1,7 @@
+source,strategy,mean_net_profit,p2.5,p97.5,P(net > 0)
+BG/NBD,Equal,4943.582,1772.216,8852.837,1.0
+BG/NBD,Proportional to CLV,8158.758,4089.989,12916.984,1.0
+BG/NBD,Linear programming,8775.79,4165.794,13563.188,1.0
+ML,Equal,4941.244,1848.021,8473.811,1.0
+ML,Proportional to CLV,8485.668,4164.794,13410.578,1.0
+ML,Linear programming,8773.083,4165.794,13914.966,1.0

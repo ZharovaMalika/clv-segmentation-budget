@@ -1,0 +1,5 @@
+source,strategy,mean,min,max
+BG/NBD,Linear programming,60.97,0.0,81.52
+BG/NBD,Proportional to CLV,52.29,0.0,68.75
+ML,Linear programming,60.97,0.0,81.52
+ML,Proportional to CLV,55.08,0.0,72.87

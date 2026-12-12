@@ -1,0 +1,3 @@
+Segment,Customers,Actual_mean,BGNBD_mean,ML_mean,Actual_total,BGNBD_total,ML_total,BGNBD / actual,ML / actual
+Champions,1746,2183.33,1796.31,1213.6,3812090.95,3136351.85,2.118952e+06,0.82,0.56
+Hibernating / lost,3220,252.68,246.14,131.53,813642.14,792561.37,423535.1,0.97,0.52

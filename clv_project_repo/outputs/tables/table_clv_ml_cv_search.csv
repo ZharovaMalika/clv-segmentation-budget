@@ -1,0 +1,3 @@
+model,cv_RMSE_mean,cv_RMSE_std,param_n_estimators,param_min_samples_leaf,param_max_features,param_max_depth,param_subsample,param_reg_lambda,param_objective,param_min_child_weight,param_learning_rate,param_colsample_bytree
+Random Forest,2231.083830402118,1166.335133102553,200,5.0,1.0,4,,,,,,
+XGBoost,2075.027098267505,1081.0350969763697,200,,,3,0.8,10.0,reg:tweedie,20.0,0.05,0.8

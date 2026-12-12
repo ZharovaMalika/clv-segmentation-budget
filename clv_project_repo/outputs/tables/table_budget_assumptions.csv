@@ -1,0 +1,16 @@
+Item,Value,Comment
+Planning horizon,184 days,Same horizon for both CLV models; no extrapolation
+CLV definition,Predicted revenue per customer (not profit),No margin data in the dataset; undiscounted
+Segment CLV,Mean predicted spend of the segment's customers,"BG/NBD + Gamma-Gamma and best ML model, each used separately"
+Contact unit,One contact per customer at most,Caps spend per segment at cost x segment size x max contacts
+Cost per contact,"0.50, 1.00, 2.00 (currency units of the data)","Base case 1.00; assumed, not observed"
+Budget sizes,"5%, 10%, 25%, 50% of the cost of contacting everyone at cost 1.00","Base case 10%; budgets are fixed in currency, so higher costs buy fewer contacts"
+Response rates,"1%, 3%, 5% (same in every segment)",Assumed; response = probability that a contacted customer produces one extra horizon-length spend equal to the segment's mean CLV
+Activity-weighted scenario,Base 3% scaled by segment holdout purchase rate / overall rate,Segment response varies with segment activity; uses holdout activity as a proxy
+Gross margin,30%,Assumed; converts revenue to gross profit
+Expected revenue per contact,response rate x segment CLV,"Linear: no diminishing returns, no cannibalisation of purchases that would happen anyway"
+Equal strategy,Budget split equally across segments,Spill-over from capped segments is redistributed equally
+Proportional strategy,Budget share proportional to segment mean CLV,Spill-over from capped segments is redistributed proportionally
+Linear programming,Maximise expected revenue; minimum spend per segment = 5% of budget (or the cap if smaller),Solved with scipy linprog (HiGHS)
+Evaluation,Planned = using predicted CLV; Realized = using actual mean holdout spend per segment,Realized shows the effect of prediction error on allocation
+Randomness,"Binomial response draws, 2000 simulations, seed 42",Covers response randomness only

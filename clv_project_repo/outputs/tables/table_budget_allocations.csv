@@ -1,0 +1,433 @@
+source,budget_fraction,budget,scenario,cost,strategy,Champions,Hibernating / lost
+BG/NBD,0.05,248.3,Low (1%),0.5,Equal,124.15,124.15
+BG/NBD,0.05,248.3,Low (1%),0.5,Proportional to CLV,218.38,29.92
+BG/NBD,0.05,248.3,Low (1%),0.5,Linear programming,235.89,12.42
+BG/NBD,0.05,248.3,Low (1%),1.0,Equal,124.15,124.15
+BG/NBD,0.05,248.3,Low (1%),1.0,Proportional to CLV,218.38,29.92
+BG/NBD,0.05,248.3,Low (1%),1.0,Linear programming,235.89,12.42
+BG/NBD,0.05,248.3,Low (1%),2.0,Equal,124.15,124.15
+BG/NBD,0.05,248.3,Low (1%),2.0,Proportional to CLV,218.38,29.92
+BG/NBD,0.05,248.3,Low (1%),2.0,Linear programming,235.89,12.42
+BG/NBD,0.05,248.3,Base (3%),0.5,Equal,124.15,124.15
+BG/NBD,0.05,248.3,Base (3%),0.5,Proportional to CLV,218.38,29.92
+BG/NBD,0.05,248.3,Base (3%),0.5,Linear programming,235.89,12.42
+BG/NBD,0.05,248.3,Base (3%),1.0,Equal,124.15,124.15
+BG/NBD,0.05,248.3,Base (3%),1.0,Proportional to CLV,218.38,29.92
+BG/NBD,0.05,248.3,Base (3%),1.0,Linear programming,235.89,12.42
+BG/NBD,0.05,248.3,Base (3%),2.0,Equal,124.15,124.15
+BG/NBD,0.05,248.3,Base (3%),2.0,Proportional to CLV,218.38,29.92
+BG/NBD,0.05,248.3,Base (3%),2.0,Linear programming,235.89,12.42
+BG/NBD,0.05,248.3,High (5%),0.5,Equal,124.15,124.15
+BG/NBD,0.05,248.3,High (5%),0.5,Proportional to CLV,218.38,29.92
+BG/NBD,0.05,248.3,High (5%),0.5,Linear programming,235.89,12.42
+BG/NBD,0.05,248.3,High (5%),1.0,Equal,124.15,124.15
+BG/NBD,0.05,248.3,High (5%),1.0,Proportional to CLV,218.38,29.92
+BG/NBD,0.05,248.3,High (5%),1.0,Linear programming,235.89,12.42
+BG/NBD,0.05,248.3,High (5%),2.0,Equal,124.15,124.15
+BG/NBD,0.05,248.3,High (5%),2.0,Proportional to CLV,218.38,29.92
+BG/NBD,0.05,248.3,High (5%),2.0,Linear programming,235.89,12.42
+BG/NBD,0.05,248.3,"Base 3%, activity-weighted",0.5,Equal,124.15,124.15
+BG/NBD,0.05,248.3,"Base 3%, activity-weighted",0.5,Proportional to CLV,218.38,29.92
+BG/NBD,0.05,248.3,"Base 3%, activity-weighted",0.5,Linear programming,235.89,12.42
+BG/NBD,0.05,248.3,"Base 3%, activity-weighted",1.0,Equal,124.15,124.15
+BG/NBD,0.05,248.3,"Base 3%, activity-weighted",1.0,Proportional to CLV,218.38,29.92
+BG/NBD,0.05,248.3,"Base 3%, activity-weighted",1.0,Linear programming,235.89,12.42
+BG/NBD,0.05,248.3,"Base 3%, activity-weighted",2.0,Equal,124.15,124.15
+BG/NBD,0.05,248.3,"Base 3%, activity-weighted",2.0,Proportional to CLV,218.38,29.92
+BG/NBD,0.05,248.3,"Base 3%, activity-weighted",2.0,Linear programming,235.89,12.42
+BG/NBD,0.1,496.6,Low (1%),0.5,Equal,248.3,248.3
+BG/NBD,0.1,496.6,Low (1%),0.5,Proportional to CLV,436.75,59.85
+BG/NBD,0.1,496.6,Low (1%),0.5,Linear programming,471.77,24.83
+BG/NBD,0.1,496.6,Low (1%),1.0,Equal,248.3,248.3
+BG/NBD,0.1,496.6,Low (1%),1.0,Proportional to CLV,436.75,59.85
+BG/NBD,0.1,496.6,Low (1%),1.0,Linear programming,471.77,24.83
+BG/NBD,0.1,496.6,Low (1%),2.0,Equal,248.3,248.3
+BG/NBD,0.1,496.6,Low (1%),2.0,Proportional to CLV,436.75,59.85
+BG/NBD,0.1,496.6,Low (1%),2.0,Linear programming,471.77,24.83
+BG/NBD,0.1,496.6,Base (3%),0.5,Equal,248.3,248.3
+BG/NBD,0.1,496.6,Base (3%),0.5,Proportional to CLV,436.75,59.85
+BG/NBD,0.1,496.6,Base (3%),0.5,Linear programming,471.77,24.83
+BG/NBD,0.1,496.6,Base (3%),1.0,Equal,248.3,248.3
+BG/NBD,0.1,496.6,Base (3%),1.0,Proportional to CLV,436.75,59.85
+BG/NBD,0.1,496.6,Base (3%),1.0,Linear programming,471.77,24.83
+BG/NBD,0.1,496.6,Base (3%),2.0,Equal,248.3,248.3
+BG/NBD,0.1,496.6,Base (3%),2.0,Proportional to CLV,436.75,59.85
+BG/NBD,0.1,496.6,Base (3%),2.0,Linear programming,471.77,24.83
+BG/NBD,0.1,496.6,High (5%),0.5,Equal,248.3,248.3
+BG/NBD,0.1,496.6,High (5%),0.5,Proportional to CLV,436.75,59.85
+BG/NBD,0.1,496.6,High (5%),0.5,Linear programming,471.77,24.83
+BG/NBD,0.1,496.6,High (5%),1.0,Equal,248.3,248.3
+BG/NBD,0.1,496.6,High (5%),1.0,Proportional to CLV,436.75,59.85
+BG/NBD,0.1,496.6,High (5%),1.0,Linear programming,471.77,24.83
+BG/NBD,0.1,496.6,High (5%),2.0,Equal,248.3,248.3
+BG/NBD,0.1,496.6,High (5%),2.0,Proportional to CLV,436.75,59.85
+BG/NBD,0.1,496.6,High (5%),2.0,Linear programming,471.77,24.83
+BG/NBD,0.1,496.6,"Base 3%, activity-weighted",0.5,Equal,248.3,248.3
+BG/NBD,0.1,496.6,"Base 3%, activity-weighted",0.5,Proportional to CLV,436.75,59.85
+BG/NBD,0.1,496.6,"Base 3%, activity-weighted",0.5,Linear programming,471.77,24.83
+BG/NBD,0.1,496.6,"Base 3%, activity-weighted",1.0,Equal,248.3,248.3
+BG/NBD,0.1,496.6,"Base 3%, activity-weighted",1.0,Proportional to CLV,436.75,59.85
+BG/NBD,0.1,496.6,"Base 3%, activity-weighted",1.0,Linear programming,471.77,24.83
+BG/NBD,0.1,496.6,"Base 3%, activity-weighted",2.0,Equal,248.3,248.3
+BG/NBD,0.1,496.6,"Base 3%, activity-weighted",2.0,Proportional to CLV,436.75,59.85
+BG/NBD,0.1,496.6,"Base 3%, activity-weighted",2.0,Linear programming,471.77,24.83
+BG/NBD,0.25,1241.5,Low (1%),0.5,Equal,620.75,620.75
+BG/NBD,0.25,1241.5,Low (1%),0.5,Proportional to CLV,873.0,368.5
+BG/NBD,0.25,1241.5,Low (1%),0.5,Linear programming,873.0,368.5
+BG/NBD,0.25,1241.5,Low (1%),1.0,Equal,620.75,620.75
+BG/NBD,0.25,1241.5,Low (1%),1.0,Proportional to CLV,1091.89,149.61
+BG/NBD,0.25,1241.5,Low (1%),1.0,Linear programming,1179.42,62.08
+BG/NBD,0.25,1241.5,Low (1%),2.0,Equal,620.75,620.75
+BG/NBD,0.25,1241.5,Low (1%),2.0,Proportional to CLV,1091.89,149.61
+BG/NBD,0.25,1241.5,Low (1%),2.0,Linear programming,1179.42,62.08
+BG/NBD,0.25,1241.5,Base (3%),0.5,Equal,620.75,620.75
+BG/NBD,0.25,1241.5,Base (3%),0.5,Proportional to CLV,873.0,368.5
+BG/NBD,0.25,1241.5,Base (3%),0.5,Linear programming,873.0,368.5
+BG/NBD,0.25,1241.5,Base (3%),1.0,Equal,620.75,620.75
+BG/NBD,0.25,1241.5,Base (3%),1.0,Proportional to CLV,1091.89,149.61
+BG/NBD,0.25,1241.5,Base (3%),1.0,Linear programming,1179.42,62.08
+BG/NBD,0.25,1241.5,Base (3%),2.0,Equal,620.75,620.75
+BG/NBD,0.25,1241.5,Base (3%),2.0,Proportional to CLV,1091.89,149.61
+BG/NBD,0.25,1241.5,Base (3%),2.0,Linear programming,1179.42,62.08
+BG/NBD,0.25,1241.5,High (5%),0.5,Equal,620.75,620.75
+BG/NBD,0.25,1241.5,High (5%),0.5,Proportional to CLV,873.0,368.5
+BG/NBD,0.25,1241.5,High (5%),0.5,Linear programming,873.0,368.5
+BG/NBD,0.25,1241.5,High (5%),1.0,Equal,620.75,620.75
+BG/NBD,0.25,1241.5,High (5%),1.0,Proportional to CLV,1091.89,149.61
+BG/NBD,0.25,1241.5,High (5%),1.0,Linear programming,1179.42,62.08
+BG/NBD,0.25,1241.5,High (5%),2.0,Equal,620.75,620.75
+BG/NBD,0.25,1241.5,High (5%),2.0,Proportional to CLV,1091.89,149.61
+BG/NBD,0.25,1241.5,High (5%),2.0,Linear programming,1179.42,62.08
+BG/NBD,0.25,1241.5,"Base 3%, activity-weighted",0.5,Equal,620.75,620.75
+BG/NBD,0.25,1241.5,"Base 3%, activity-weighted",0.5,Proportional to CLV,873.0,368.5
+BG/NBD,0.25,1241.5,"Base 3%, activity-weighted",0.5,Linear programming,873.0,368.5
+BG/NBD,0.25,1241.5,"Base 3%, activity-weighted",1.0,Equal,620.75,620.75
+BG/NBD,0.25,1241.5,"Base 3%, activity-weighted",1.0,Proportional to CLV,1091.89,149.61
+BG/NBD,0.25,1241.5,"Base 3%, activity-weighted",1.0,Linear programming,1179.42,62.08
+BG/NBD,0.25,1241.5,"Base 3%, activity-weighted",2.0,Equal,620.75,620.75
+BG/NBD,0.25,1241.5,"Base 3%, activity-weighted",2.0,Proportional to CLV,1091.89,149.61
+BG/NBD,0.25,1241.5,"Base 3%, activity-weighted",2.0,Linear programming,1179.42,62.08
+BG/NBD,0.5,2483.0,Low (1%),0.5,Equal,873.0,1610.0
+BG/NBD,0.5,2483.0,Low (1%),0.5,Proportional to CLV,873.0,1610.0
+BG/NBD,0.5,2483.0,Low (1%),0.5,Linear programming,873.0,1610.0
+BG/NBD,0.5,2483.0,Low (1%),1.0,Equal,1241.5,1241.5
+BG/NBD,0.5,2483.0,Low (1%),1.0,Proportional to CLV,1746.0,737.0
+BG/NBD,0.5,2483.0,Low (1%),1.0,Linear programming,1746.0,737.0
+BG/NBD,0.5,2483.0,Low (1%),2.0,Equal,1241.5,1241.5
+BG/NBD,0.5,2483.0,Low (1%),2.0,Proportional to CLV,2183.77,299.23
+BG/NBD,0.5,2483.0,Low (1%),2.0,Linear programming,2358.85,124.15
+BG/NBD,0.5,2483.0,Base (3%),0.5,Equal,873.0,1610.0
+BG/NBD,0.5,2483.0,Base (3%),0.5,Proportional to CLV,873.0,1610.0
+BG/NBD,0.5,2483.0,Base (3%),0.5,Linear programming,873.0,1610.0
+BG/NBD,0.5,2483.0,Base (3%),1.0,Equal,1241.5,1241.5
+BG/NBD,0.5,2483.0,Base (3%),1.0,Proportional to CLV,1746.0,737.0
+BG/NBD,0.5,2483.0,Base (3%),1.0,Linear programming,1746.0,737.0
+BG/NBD,0.5,2483.0,Base (3%),2.0,Equal,1241.5,1241.5
+BG/NBD,0.5,2483.0,Base (3%),2.0,Proportional to CLV,2183.77,299.23
+BG/NBD,0.5,2483.0,Base (3%),2.0,Linear programming,2358.85,124.15
+BG/NBD,0.5,2483.0,High (5%),0.5,Equal,873.0,1610.0
+BG/NBD,0.5,2483.0,High (5%),0.5,Proportional to CLV,873.0,1610.0
+BG/NBD,0.5,2483.0,High (5%),0.5,Linear programming,873.0,1610.0
+BG/NBD,0.5,2483.0,High (5%),1.0,Equal,1241.5,1241.5
+BG/NBD,0.5,2483.0,High (5%),1.0,Proportional to CLV,1746.0,737.0
+BG/NBD,0.5,2483.0,High (5%),1.0,Linear programming,1746.0,737.0
+BG/NBD,0.5,2483.0,High (5%),2.0,Equal,1241.5,1241.5
+BG/NBD,0.5,2483.0,High (5%),2.0,Proportional to CLV,2183.77,299.23
+BG/NBD,0.5,2483.0,High (5%),2.0,Linear programming,2358.85,124.15
+BG/NBD,0.5,2483.0,"Base 3%, activity-weighted",0.5,Equal,873.0,1610.0
+BG/NBD,0.5,2483.0,"Base 3%, activity-weighted",0.5,Proportional to CLV,873.0,1610.0
+BG/NBD,0.5,2483.0,"Base 3%, activity-weighted",0.5,Linear programming,873.0,1610.0
+BG/NBD,0.5,2483.0,"Base 3%, activity-weighted",1.0,Equal,1241.5,1241.5
+BG/NBD,0.5,2483.0,"Base 3%, activity-weighted",1.0,Proportional to CLV,1746.0,737.0
+BG/NBD,0.5,2483.0,"Base 3%, activity-weighted",1.0,Linear programming,1746.0,737.0
+BG/NBD,0.5,2483.0,"Base 3%, activity-weighted",2.0,Equal,1241.5,1241.5
+BG/NBD,0.5,2483.0,"Base 3%, activity-weighted",2.0,Proportional to CLV,2183.77,299.23
+BG/NBD,0.5,2483.0,"Base 3%, activity-weighted",2.0,Linear programming,2358.85,124.15
+ML,0.05,248.3,Low (1%),0.5,Equal,124.15,124.15
+ML,0.05,248.3,Low (1%),0.5,Proportional to CLV,224.02,24.28
+ML,0.05,248.3,Low (1%),0.5,Linear programming,235.89,12.42
+ML,0.05,248.3,Low (1%),1.0,Equal,124.15,124.15
+ML,0.05,248.3,Low (1%),1.0,Proportional to CLV,224.02,24.28
+ML,0.05,248.3,Low (1%),1.0,Linear programming,235.89,12.42
+ML,0.05,248.3,Low (1%),2.0,Equal,124.15,124.15
+ML,0.05,248.3,Low (1%),2.0,Proportional to CLV,224.02,24.28
+ML,0.05,248.3,Low (1%),2.0,Linear programming,235.89,12.42
+ML,0.05,248.3,Base (3%),0.5,Equal,124.15,124.15
+ML,0.05,248.3,Base (3%),0.5,Proportional to CLV,224.02,24.28
+ML,0.05,248.3,Base (3%),0.5,Linear programming,235.89,12.42
+ML,0.05,248.3,Base (3%),1.0,Equal,124.15,124.15
+ML,0.05,248.3,Base (3%),1.0,Proportional to CLV,224.02,24.28
+ML,0.05,248.3,Base (3%),1.0,Linear programming,235.89,12.42
+ML,0.05,248.3,Base (3%),2.0,Equal,124.15,124.15
+ML,0.05,248.3,Base (3%),2.0,Proportional to CLV,224.02,24.28
+ML,0.05,248.3,Base (3%),2.0,Linear programming,235.89,12.42
+ML,0.05,248.3,High (5%),0.5,Equal,124.15,124.15
+ML,0.05,248.3,High (5%),0.5,Proportional to CLV,224.02,24.28
+ML,0.05,248.3,High (5%),0.5,Linear programming,235.89,12.42
+ML,0.05,248.3,High (5%),1.0,Equal,124.15,124.15
+ML,0.05,248.3,High (5%),1.0,Proportional to CLV,224.02,24.28
+ML,0.05,248.3,High (5%),1.0,Linear programming,235.89,12.42
+ML,0.05,248.3,High (5%),2.0,Equal,124.15,124.15
+ML,0.05,248.3,High (5%),2.0,Proportional to CLV,224.02,24.28
+ML,0.05,248.3,High (5%),2.0,Linear programming,235.89,12.42
+ML,0.05,248.3,"Base 3%, activity-weighted",0.5,Equal,124.15,124.15
+ML,0.05,248.3,"Base 3%, activity-weighted",0.5,Proportional to CLV,224.02,24.28
+ML,0.05,248.3,"Base 3%, activity-weighted",0.5,Linear programming,235.89,12.42
+ML,0.05,248.3,"Base 3%, activity-weighted",1.0,Equal,124.15,124.15
+ML,0.05,248.3,"Base 3%, activity-weighted",1.0,Proportional to CLV,224.02,24.28
+ML,0.05,248.3,"Base 3%, activity-weighted",1.0,Linear programming,235.89,12.42
+ML,0.05,248.3,"Base 3%, activity-weighted",2.0,Equal,124.15,124.15
+ML,0.05,248.3,"Base 3%, activity-weighted",2.0,Proportional to CLV,224.02,24.28
+ML,0.05,248.3,"Base 3%, activity-weighted",2.0,Linear programming,235.89,12.42
+ML,0.1,496.6,Low (1%),0.5,Equal,248.3,248.3
+ML,0.1,496.6,Low (1%),0.5,Proportional to CLV,448.04,48.56
+ML,0.1,496.6,Low (1%),0.5,Linear programming,471.77,24.83
+ML,0.1,496.6,Low (1%),1.0,Equal,248.3,248.3
+ML,0.1,496.6,Low (1%),1.0,Proportional to CLV,448.04,48.56
+ML,0.1,496.6,Low (1%),1.0,Linear programming,471.77,24.83
+ML,0.1,496.6,Low (1%),2.0,Equal,248.3,248.3
+ML,0.1,496.6,Low (1%),2.0,Proportional to CLV,448.04,48.56
+ML,0.1,496.6,Low (1%),2.0,Linear programming,471.77,24.83
+ML,0.1,496.6,Base (3%),0.5,Equal,248.3,248.3
+ML,0.1,496.6,Base (3%),0.5,Proportional to CLV,448.04,48.56
+ML,0.1,496.6,Base (3%),0.5,Linear programming,471.77,24.83
+ML,0.1,496.6,Base (3%),1.0,Equal,248.3,248.3
+ML,0.1,496.6,Base (3%),1.0,Proportional to CLV,448.04,48.56
+ML,0.1,496.6,Base (3%),1.0,Linear programming,471.77,24.83
+ML,0.1,496.6,Base (3%),2.0,Equal,248.3,248.3
+ML,0.1,496.6,Base (3%),2.0,Proportional to CLV,448.04,48.56
+ML,0.1,496.6,Base (3%),2.0,Linear programming,471.77,24.83
+ML,0.1,496.6,High (5%),0.5,Equal,248.3,248.3
+ML,0.1,496.6,High (5%),0.5,Proportional to CLV,448.04,48.56
+ML,0.1,496.6,High (5%),0.5,Linear programming,471.77,24.83
+ML,0.1,496.6,High (5%),1.0,Equal,248.3,248.3
+ML,0.1,496.6,High (5%),1.0,Proportional to CLV,448.04,48.56
+ML,0.1,496.6,High (5%),1.0,Linear programming,471.77,24.83
+ML,0.1,496.6,High (5%),2.0,Equal,248.3,248.3
+ML,0.1,496.6,High (5%),2.0,Proportional to CLV,448.04,48.56
+ML,0.1,496.6,High (5%),2.0,Linear programming,471.77,24.83
+ML,0.1,496.6,"Base 3%, activity-weighted",0.5,Equal,248.3,248.3
+ML,0.1,496.6,"Base 3%, activity-weighted",0.5,Proportional to CLV,448.04,48.56
+ML,0.1,496.6,"Base 3%, activity-weighted",0.5,Linear programming,471.77,24.83
+ML,0.1,496.6,"Base 3%, activity-weighted",1.0,Equal,248.3,248.3
+ML,0.1,496.6,"Base 3%, activity-weighted",1.0,Proportional to CLV,448.04,48.56
+ML,0.1,496.6,"Base 3%, activity-weighted",1.0,Linear programming,471.77,24.83
+ML,0.1,496.6,"Base 3%, activity-weighted",2.0,Equal,248.3,248.3
+ML,0.1,496.6,"Base 3%, activity-weighted",2.0,Proportional to CLV,448.04,48.56
+ML,0.1,496.6,"Base 3%, activity-weighted",2.0,Linear programming,471.77,24.83
+ML,0.25,1241.5,Low (1%),0.5,Equal,620.75,620.75
+ML,0.25,1241.5,Low (1%),0.5,Proportional to CLV,873.0,368.5
+ML,0.25,1241.5,Low (1%),0.5,Linear programming,873.0,368.5
+ML,0.25,1241.5,Low (1%),1.0,Equal,620.75,620.75
+ML,0.25,1241.5,Low (1%),1.0,Proportional to CLV,1120.1,121.4
+ML,0.25,1241.5,Low (1%),1.0,Linear programming,1179.42,62.08
+ML,0.25,1241.5,Low (1%),2.0,Equal,620.75,620.75
+ML,0.25,1241.5,Low (1%),2.0,Proportional to CLV,1120.1,121.4
+ML,0.25,1241.5,Low (1%),2.0,Linear programming,1179.42,62.08
+ML,0.25,1241.5,Base (3%),0.5,Equal,620.75,620.75
+ML,0.25,1241.5,Base (3%),0.5,Proportional to CLV,873.0,368.5
+ML,0.25,1241.5,Base (3%),0.5,Linear programming,873.0,368.5
+ML,0.25,1241.5,Base (3%),1.0,Equal,620.75,620.75
+ML,0.25,1241.5,Base (3%),1.0,Proportional to CLV,1120.1,121.4
+ML,0.25,1241.5,Base (3%),1.0,Linear programming,1179.42,62.08
+ML,0.25,1241.5,Base (3%),2.0,Equal,620.75,620.75
+ML,0.25,1241.5,Base (3%),2.0,Proportional to CLV,1120.1,121.4
+ML,0.25,1241.5,Base (3%),2.0,Linear programming,1179.42,62.08
+ML,0.25,1241.5,High (5%),0.5,Equal,620.75,620.75
+ML,0.25,1241.5,High (5%),0.5,Proportional to CLV,873.0,368.5
+ML,0.25,1241.5,High (5%),0.5,Linear programming,873.0,368.5
+ML,0.25,1241.5,High (5%),1.0,Equal,620.75,620.75
+ML,0.25,1241.5,High (5%),1.0,Proportional to CLV,1120.1,121.4
+ML,0.25,1241.5,High (5%),1.0,Linear programming,1179.42,62.08
+ML,0.25,1241.5,High (5%),2.0,Equal,620.75,620.75
+ML,0.25,1241.5,High (5%),2.0,Proportional to CLV,1120.1,121.4
+ML,0.25,1241.5,High (5%),2.0,Linear programming,1179.42,62.08
+ML,0.25,1241.5,"Base 3%, activity-weighted",0.5,Equal,620.75,620.75
+ML,0.25,1241.5,"Base 3%, activity-weighted",0.5,Proportional to CLV,873.0,368.5
+ML,0.25,1241.5,"Base 3%, activity-weighted",0.5,Linear programming,873.0,368.5
+ML,0.25,1241.5,"Base 3%, activity-weighted",1.0,Equal,620.75,620.75
+ML,0.25,1241.5,"Base 3%, activity-weighted",1.0,Proportional to CLV,1120.1,121.4
+ML,0.25,1241.5,"Base 3%, activity-weighted",1.0,Linear programming,1179.42,62.08
+ML,0.25,1241.5,"Base 3%, activity-weighted",2.0,Equal,620.75,620.75
+ML,0.25,1241.5,"Base 3%, activity-weighted",2.0,Proportional to CLV,1120.1,121.4
+ML,0.25,1241.5,"Base 3%, activity-weighted",2.0,Linear programming,1179.42,62.08
+ML,0.5,2483.0,Low (1%),0.5,Equal,873.0,1610.0
+ML,0.5,2483.0,Low (1%),0.5,Proportional to CLV,873.0,1610.0
+ML,0.5,2483.0,Low (1%),0.5,Linear programming,873.0,1610.0
+ML,0.5,2483.0,Low (1%),1.0,Equal,1241.5,1241.5
+ML,0.5,2483.0,Low (1%),1.0,Proportional to CLV,1746.0,737.0
+ML,0.5,2483.0,Low (1%),1.0,Linear programming,1746.0,737.0
+ML,0.5,2483.0,Low (1%),2.0,Equal,1241.5,1241.5
+ML,0.5,2483.0,Low (1%),2.0,Proportional to CLV,2240.2,242.8
+ML,0.5,2483.0,Low (1%),2.0,Linear programming,2358.85,124.15
+ML,0.5,2483.0,Base (3%),0.5,Equal,873.0,1610.0
+ML,0.5,2483.0,Base (3%),0.5,Proportional to CLV,873.0,1610.0
+ML,0.5,2483.0,Base (3%),0.5,Linear programming,873.0,1610.0
+ML,0.5,2483.0,Base (3%),1.0,Equal,1241.5,1241.5
+ML,0.5,2483.0,Base (3%),1.0,Proportional to CLV,1746.0,737.0
+ML,0.5,2483.0,Base (3%),1.0,Linear programming,1746.0,737.0
+ML,0.5,2483.0,Base (3%),2.0,Equal,1241.5,1241.5
+ML,0.5,2483.0,Base (3%),2.0,Proportional to CLV,2240.2,242.8
+ML,0.5,2483.0,Base (3%),2.0,Linear programming,2358.85,124.15
+ML,0.5,2483.0,High (5%),0.5,Equal,873.0,1610.0
+ML,0.5,2483.0,High (5%),0.5,Proportional to CLV,873.0,1610.0
+ML,0.5,2483.0,High (5%),0.5,Linear programming,873.0,1610.0
+ML,0.5,2483.0,High (5%),1.0,Equal,1241.5,1241.5
+ML,0.5,2483.0,High (5%),1.0,Proportional to CLV,1746.0,737.0
+ML,0.5,2483.0,High (5%),1.0,Linear programming,1746.0,737.0
+ML,0.5,2483.0,High (5%),2.0,Equal,1241.5,1241.5
+ML,0.5,2483.0,High (5%),2.0,Proportional to CLV,2240.2,242.8
+ML,0.5,2483.0,High (5%),2.0,Linear programming,2358.85,124.15
+ML,0.5,2483.0,"Base 3%, activity-weighted",0.5,Equal,873.0,1610.0
+ML,0.5,2483.0,"Base 3%, activity-weighted",0.5,Proportional to CLV,873.0,1610.0
+ML,0.5,2483.0,"Base 3%, activity-weighted",0.5,Linear programming,873.0,1610.0
+ML,0.5,2483.0,"Base 3%, activity-weighted",1.0,Equal,1241.5,1241.5
+ML,0.5,2483.0,"Base 3%, activity-weighted",1.0,Proportional to CLV,1746.0,737.0
+ML,0.5,2483.0,"Base 3%, activity-weighted",1.0,Linear programming,1746.0,737.0
+ML,0.5,2483.0,"Base 3%, activity-weighted",2.0,Equal,1241.5,1241.5
+ML,0.5,2483.0,"Base 3%, activity-weighted",2.0,Proportional to CLV,2240.2,242.8
+ML,0.5,2483.0,"Base 3%, activity-weighted",2.0,Linear programming,2358.85,124.15
+Oracle,0.05,248.3,Low (1%),0.5,Equal,124.15,124.15
+Oracle,0.05,248.3,Low (1%),0.5,Proportional to CLV,222.54,25.76
+Oracle,0.05,248.3,Low (1%),0.5,Linear programming,235.89,12.42
+Oracle,0.05,248.3,Low (1%),1.0,Equal,124.15,124.15
+Oracle,0.05,248.3,Low (1%),1.0,Proportional to CLV,222.54,25.76
+Oracle,0.05,248.3,Low (1%),1.0,Linear programming,235.89,12.42
+Oracle,0.05,248.3,Low (1%),2.0,Equal,124.15,124.15
+Oracle,0.05,248.3,Low (1%),2.0,Proportional to CLV,222.54,25.76
+Oracle,0.05,248.3,Low (1%),2.0,Linear programming,235.89,12.42
+Oracle,0.05,248.3,Base (3%),0.5,Equal,124.15,124.15
+Oracle,0.05,248.3,Base (3%),0.5,Proportional to CLV,222.54,25.76
+Oracle,0.05,248.3,Base (3%),0.5,Linear programming,235.89,12.42
+Oracle,0.05,248.3,Base (3%),1.0,Equal,124.15,124.15
+Oracle,0.05,248.3,Base (3%),1.0,Proportional to CLV,222.54,25.76
+Oracle,0.05,248.3,Base (3%),1.0,Linear programming,235.89,12.42
+Oracle,0.05,248.3,Base (3%),2.0,Equal,124.15,124.15
+Oracle,0.05,248.3,Base (3%),2.0,Proportional to CLV,222.54,25.76
+Oracle,0.05,248.3,Base (3%),2.0,Linear programming,235.89,12.42
+Oracle,0.05,248.3,High (5%),0.5,Equal,124.15,124.15
+Oracle,0.05,248.3,High (5%),0.5,Proportional to CLV,222.54,25.76
+Oracle,0.05,248.3,High (5%),0.5,Linear programming,235.89,12.42
+Oracle,0.05,248.3,High (5%),1.0,Equal,124.15,124.15
+Oracle,0.05,248.3,High (5%),1.0,Proportional to CLV,222.54,25.76
+Oracle,0.05,248.3,High (5%),1.0,Linear programming,235.89,12.42
+Oracle,0.05,248.3,High (5%),2.0,Equal,124.15,124.15
+Oracle,0.05,248.3,High (5%),2.0,Proportional to CLV,222.54,25.76
+Oracle,0.05,248.3,High (5%),2.0,Linear programming,235.89,12.42
+Oracle,0.05,248.3,"Base 3%, activity-weighted",0.5,Equal,124.15,124.15
+Oracle,0.05,248.3,"Base 3%, activity-weighted",0.5,Proportional to CLV,222.54,25.76
+Oracle,0.05,248.3,"Base 3%, activity-weighted",0.5,Linear programming,235.89,12.42
+Oracle,0.05,248.3,"Base 3%, activity-weighted",1.0,Equal,124.15,124.15
+Oracle,0.05,248.3,"Base 3%, activity-weighted",1.0,Proportional to CLV,222.54,25.76
+Oracle,0.05,248.3,"Base 3%, activity-weighted",1.0,Linear programming,235.89,12.42
+Oracle,0.05,248.3,"Base 3%, activity-weighted",2.0,Equal,124.15,124.15
+Oracle,0.05,248.3,"Base 3%, activity-weighted",2.0,Proportional to CLV,222.54,25.76
+Oracle,0.05,248.3,"Base 3%, activity-weighted",2.0,Linear programming,235.89,12.42
+Oracle,0.1,496.6,Low (1%),0.5,Equal,248.3,248.3
+Oracle,0.1,496.6,Low (1%),0.5,Proportional to CLV,445.09,51.51
+Oracle,0.1,496.6,Low (1%),0.5,Linear programming,471.77,24.83
+Oracle,0.1,496.6,Low (1%),1.0,Equal,248.3,248.3
+Oracle,0.1,496.6,Low (1%),1.0,Proportional to CLV,445.09,51.51
+Oracle,0.1,496.6,Low (1%),1.0,Linear programming,471.77,24.83
+Oracle,0.1,496.6,Low (1%),2.0,Equal,248.3,248.3
+Oracle,0.1,496.6,Low (1%),2.0,Proportional to CLV,445.09,51.51
+Oracle,0.1,496.6,Low (1%),2.0,Linear programming,471.77,24.83
+Oracle,0.1,496.6,Base (3%),0.5,Equal,248.3,248.3
+Oracle,0.1,496.6,Base (3%),0.5,Proportional to CLV,445.09,51.51
+Oracle,0.1,496.6,Base (3%),0.5,Linear programming,471.77,24.83
+Oracle,0.1,496.6,Base (3%),1.0,Equal,248.3,248.3
+Oracle,0.1,496.6,Base (3%),1.0,Proportional to CLV,445.09,51.51
+Oracle,0.1,496.6,Base (3%),1.0,Linear programming,471.77,24.83
+Oracle,0.1,496.6,Base (3%),2.0,Equal,248.3,248.3
+Oracle,0.1,496.6,Base (3%),2.0,Proportional to CLV,445.09,51.51
+Oracle,0.1,496.6,Base (3%),2.0,Linear programming,471.77,24.83
+Oracle,0.1,496.6,High (5%),0.5,Equal,248.3,248.3
+Oracle,0.1,496.6,High (5%),0.5,Proportional to CLV,445.09,51.51
+Oracle,0.1,496.6,High (5%),0.5,Linear programming,471.77,24.83
+Oracle,0.1,496.6,High (5%),1.0,Equal,248.3,248.3
+Oracle,0.1,496.6,High (5%),1.0,Proportional to CLV,445.09,51.51
+Oracle,0.1,496.6,High (5%),1.0,Linear programming,471.77,24.83
+Oracle,0.1,496.6,High (5%),2.0,Equal,248.3,248.3
+Oracle,0.1,496.6,High (5%),2.0,Proportional to CLV,445.09,51.51
+Oracle,0.1,496.6,High (5%),2.0,Linear programming,471.77,24.83
+Oracle,0.1,496.6,"Base 3%, activity-weighted",0.5,Equal,248.3,248.3
+Oracle,0.1,496.6,"Base 3%, activity-weighted",0.5,Proportional to CLV,445.09,51.51
+Oracle,0.1,496.6,"Base 3%, activity-weighted",0.5,Linear programming,471.77,24.83
+Oracle,0.1,496.6,"Base 3%, activity-weighted",1.0,Equal,248.3,248.3
+Oracle,0.1,496.6,"Base 3%, activity-weighted",1.0,Proportional to CLV,445.09,51.51
+Oracle,0.1,496.6,"Base 3%, activity-weighted",1.0,Linear programming,471.77,24.83
+Oracle,0.1,496.6,"Base 3%, activity-weighted",2.0,Equal,248.3,248.3
+Oracle,0.1,496.6,"Base 3%, activity-weighted",2.0,Proportional to CLV,445.09,51.51
+Oracle,0.1,496.6,"Base 3%, activity-weighted",2.0,Linear programming,471.77,24.83
+Oracle,0.25,1241.5,Low (1%),0.5,Equal,620.75,620.75
+Oracle,0.25,1241.5,Low (1%),0.5,Proportional to CLV,873.0,368.5
+Oracle,0.25,1241.5,Low (1%),0.5,Linear programming,873.0,368.5
+Oracle,0.25,1241.5,Low (1%),1.0,Equal,620.75,620.75
+Oracle,0.25,1241.5,Low (1%),1.0,Proportional to CLV,1112.72,128.78
+Oracle,0.25,1241.5,Low (1%),1.0,Linear programming,1179.42,62.08
+Oracle,0.25,1241.5,Low (1%),2.0,Equal,620.75,620.75
+Oracle,0.25,1241.5,Low (1%),2.0,Proportional to CLV,1112.72,128.78
+Oracle,0.25,1241.5,Low (1%),2.0,Linear programming,1179.42,62.08
+Oracle,0.25,1241.5,Base (3%),0.5,Equal,620.75,620.75
+Oracle,0.25,1241.5,Base (3%),0.5,Proportional to CLV,873.0,368.5
+Oracle,0.25,1241.5,Base (3%),0.5,Linear programming,873.0,368.5
+Oracle,0.25,1241.5,Base (3%),1.0,Equal,620.75,620.75
+Oracle,0.25,1241.5,Base (3%),1.0,Proportional to CLV,1112.72,128.78
+Oracle,0.25,1241.5,Base (3%),1.0,Linear programming,1179.42,62.08
+Oracle,0.25,1241.5,Base (3%),2.0,Equal,620.75,620.75
+Oracle,0.25,1241.5,Base (3%),2.0,Proportional to CLV,1112.72,128.78
+Oracle,0.25,1241.5,Base (3%),2.0,Linear programming,1179.42,62.08
+Oracle,0.25,1241.5,High (5%),0.5,Equal,620.75,620.75
+Oracle,0.25,1241.5,High (5%),0.5,Proportional to CLV,873.0,368.5
+Oracle,0.25,1241.5,High (5%),0.5,Linear programming,873.0,368.5
+Oracle,0.25,1241.5,High (5%),1.0,Equal,620.75,620.75
+Oracle,0.25,1241.5,High (5%),1.0,Proportional to CLV,1112.72,128.78
+Oracle,0.25,1241.5,High (5%),1.0,Linear programming,1179.42,62.08
+Oracle,0.25,1241.5,High (5%),2.0,Equal,620.75,620.75
+Oracle,0.25,1241.5,High (5%),2.0,Proportional to CLV,1112.72,128.78
+Oracle,0.25,1241.5,High (5%),2.0,Linear programming,1179.42,62.08
+Oracle,0.25,1241.5,"Base 3%, activity-weighted",0.5,Equal,620.75,620.75
+Oracle,0.25,1241.5,"Base 3%, activity-weighted",0.5,Proportional to CLV,873.0,368.5
+Oracle,0.25,1241.5,"Base 3%, activity-weighted",0.5,Linear programming,873.0,368.5
+Oracle,0.25,1241.5,"Base 3%, activity-weighted",1.0,Equal,620.75,620.75
+Oracle,0.25,1241.5,"Base 3%, activity-weighted",1.0,Proportional to CLV,1112.72,128.78
+Oracle,0.25,1241.5,"Base 3%, activity-weighted",1.0,Linear programming,1179.42,62.08
+Oracle,0.25,1241.5,"Base 3%, activity-weighted",2.0,Equal,620.75,620.75
+Oracle,0.25,1241.5,"Base 3%, activity-weighted",2.0,Proportional to CLV,1112.72,128.78
+Oracle,0.25,1241.5,"Base 3%, activity-weighted",2.0,Linear programming,1179.42,62.08
+Oracle,0.5,2483.0,Low (1%),0.5,Equal,873.0,1610.0
+Oracle,0.5,2483.0,Low (1%),0.5,Proportional to CLV,873.0,1610.0
+Oracle,0.5,2483.0,Low (1%),0.5,Linear programming,873.0,1610.0
+Oracle,0.5,2483.0,Low (1%),1.0,Equal,1241.5,1241.5
+Oracle,0.5,2483.0,Low (1%),1.0,Proportional to CLV,1746.0,737.0
+Oracle,0.5,2483.0,Low (1%),1.0,Linear programming,1746.0,737.0
+Oracle,0.5,2483.0,Low (1%),2.0,Equal,1241.5,1241.5
+Oracle,0.5,2483.0,Low (1%),2.0,Proportional to CLV,2225.44,257.56
+Oracle,0.5,2483.0,Low (1%),2.0,Linear programming,2358.85,124.15
+Oracle,0.5,2483.0,Base (3%),0.5,Equal,873.0,1610.0
+Oracle,0.5,2483.0,Base (3%),0.5,Proportional to CLV,873.0,1610.0
+Oracle,0.5,2483.0,Base (3%),0.5,Linear programming,873.0,1610.0
+Oracle,0.5,2483.0,Base (3%),1.0,Equal,1241.5,1241.5
+Oracle,0.5,2483.0,Base (3%),1.0,Proportional to CLV,1746.0,737.0
+Oracle,0.5,2483.0,Base (3%),1.0,Linear programming,1746.0,737.0
+Oracle,0.5,2483.0,Base (3%),2.0,Equal,1241.5,1241.5
+Oracle,0.5,2483.0,Base (3%),2.0,Proportional to CLV,2225.44,257.56
+Oracle,0.5,2483.0,Base (3%),2.0,Linear programming,2358.85,124.15
+Oracle,0.5,2483.0,High (5%),0.5,Equal,873.0,1610.0
+Oracle,0.5,2483.0,High (5%),0.5,Proportional to CLV,873.0,1610.0
+Oracle,0.5,2483.0,High (5%),0.5,Linear programming,873.0,1610.0
+Oracle,0.5,2483.0,High (5%),1.0,Equal,1241.5,1241.5
+Oracle,0.5,2483.0,High (5%),1.0,Proportional to CLV,1746.0,737.0
+Oracle,0.5,2483.0,High (5%),1.0,Linear programming,1746.0,737.0
+Oracle,0.5,2483.0,High (5%),2.0,Equal,1241.5,1241.5
+Oracle,0.5,2483.0,High (5%),2.0,Proportional to CLV,2225.44,257.56
+Oracle,0.5,2483.0,High (5%),2.0,Linear programming,2358.85,124.15
+Oracle,0.5,2483.0,"Base 3%, activity-weighted",0.5,Equal,873.0,1610.0
+Oracle,0.5,2483.0,"Base 3%, activity-weighted",0.5,Proportional to CLV,873.0,1610.0
+Oracle,0.5,2483.0,"Base 3%, activity-weighted",0.5,Linear programming,873.0,1610.0
+Oracle,0.5,2483.0,"Base 3%, activity-weighted",1.0,Equal,1241.5,1241.5
+Oracle,0.5,2483.0,"Base 3%, activity-weighted",1.0,Proportional to CLV,1746.0,737.0
+Oracle,0.5,2483.0,"Base 3%, activity-weighted",1.0,Linear programming,1746.0,737.0
+Oracle,0.5,2483.0,"Base 3%, activity-weighted",2.0,Equal,1241.5,1241.5
+Oracle,0.5,2483.0,"Base 3%, activity-weighted",2.0,Proportional to CLV,2225.44,257.56
+Oracle,0.5,2483.0,"Base 3%, activity-weighted",2.0,Linear programming,2358.85,124.15

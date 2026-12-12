@@ -1,0 +1,10 @@
+Metric,Value
+Rows,"805,549"
+Unique customers,"5,878"
+Unique invoices,"36,969"
+Unique products (StockCode),"4,631"
+Countries,41
+Total revenue,"17,743,429.18"
+Mean basket value (per invoice),479.95
+Start date,2009-12-01
+End date,2011-12-09

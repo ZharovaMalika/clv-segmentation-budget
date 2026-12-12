@@ -1,0 +1,7 @@
+step,rows_before,rows_removed,rows_after,pct_of_original_removed,comment
+0. Raw data (both sheets),1067371,0,1067371,0.0,Initial dataset
+1. Cancelled invoices (Invoice starts with 'C'),1067371,19494,1047877,1.826,
+2. Missing CustomerID,1047877,242257,805620,22.697,
+3. Quantity <= 0,805620,0,805620,0.0,
+4. Price <= 0,805620,71,805549,0.007,
+FINAL clean dataset,1067371,261822,805549,24.53,Total removed

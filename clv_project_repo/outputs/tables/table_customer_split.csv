@@ -1,0 +1,5 @@
+Group,Count,Share_of_calibration_%
+Customers in calibration,4966,100.0
+Calibration customers who also buy in holdout (repeat),2581,51.97
+Calibration customers with NO purchase in holdout (spend = 0),2385,48.03
+New customers only in holdout (excluded from CLV evaluation),912,

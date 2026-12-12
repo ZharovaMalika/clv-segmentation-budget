@@ -1,0 +1,4 @@
+model,MAE,RMSE,R2,Spearman,Top-decile lift,Top-decile revenue share %,Total predicted / actual,count_RMSE
+pen_bg=0.0,616.776,3471.389,0.62,0.626,6.123,61.284,0.839,1.79
+pen_bg=0.0001,616.145,3463.862,0.622,0.626,6.13,61.348,0.842,1.787
+pen_bg=0.001,615.928,3454.072,0.624,0.625,6.128,61.334,0.849,1.784

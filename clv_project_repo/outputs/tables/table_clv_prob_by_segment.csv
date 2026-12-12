@@ -1,0 +1,3 @@
+Segment,Customers,Pred_spend_mean,Actual_spend_mean,Pred_spend_total,Actual_spend_total,CLV_12m_mean,P_alive_mean,Pred/Actual total
+Champions,1746,1796.31,2183.33,3136351.85,3812090.95,3521.52,0.93,0.82
+Hibernating / lost,3220,246.14,252.68,792561.37,813642.14,479.1,0.9,0.97

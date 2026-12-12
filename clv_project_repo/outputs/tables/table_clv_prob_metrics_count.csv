@@ -1,0 +1,2 @@
+model,MAE,RMSE,R2,Spearman,Top-decile lift,Top-decile revenue share %,Total predicted / actual
+BG/NBD (purchase count),1.05,1.784,0.708,0.623,4.312,43.15,0.993
